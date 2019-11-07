@@ -16,3 +16,11 @@ Entender Java Telegram Bot API (https://github.com/pengrad/java-telegram-bot-api
 Acceder a la Documentación Java Telegram Bot API  (https://core.telegram.org/api)
  Ver y analizar distintos manuales o tutoriales donde se mencione la implementación de un bot
 (https://www.adictosaltrabajo.com/2018/06/13/bot-de-telegram-con-java/)
+
+como adicionar o crear un bot en Telegram
+link: 
+Consultar Trm por el servicio publico de la Superfinanciera
+
+link:[Manual Consumo del Servicio Web de la TRM](https://www.superfinanciera.gov.co/descargas?com=institucional&name=pubFile1016117&downloadname=20151228manualserviciowebtrm.pdf)
+
+
