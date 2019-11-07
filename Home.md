@@ -19,8 +19,10 @@ Acceder a la Documentación Java Telegram Bot API  (https://core.telegram.org/ap
 
 como adicionar o crear un bot en Telegram
 link: 
-Consultar Trm por el servicio publico de la Superfinanciera
 
-link:[Manual Consumo del Servicio Web de la TRM](https://www.superfinanciera.gov.co/descargas?com=institucional&name=pubFile1016117&downloadname=20151228manualserviciowebtrm.pdf)
+
+Consultar Trm por el servicio publico de la Superfinanciera:
+
+[Manual Consumo del Servicio Web de la TRM](https://www.superfinanciera.gov.co/descargas?com=institucional&name=pubFile1016117&downloadname=20151228manualserviciowebtrm.pdf)
 
 
