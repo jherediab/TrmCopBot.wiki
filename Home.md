@@ -26,3 +26,48 @@ Consultar Trm por el servicio publico de la Superfinanciera:
 [Manual Consumo del Servicio Web de la TRM](https://www.superfinanciera.gov.co/descargas?com=institucional&name=pubFile1016117&downloadname=20151228manualserviciowebtrm.pdf)
 
 
+
+
+BotFather
+name bot: trm Colombia
+username for your bot: TrmCopBot
+
+
+you will it ar t.me/TrmCopBot
+
+Use this token to access the HTTP API:
+1056358363:AAGeHgh2GonqYfTKxumVE_nSVuaGTiXjVQE
+Keep your token secure and store it safely, it can be used by anyone to control your bot.
+
+
+https://web.telegram.org/#/im?p=@BotFather
+
+
+
+
+java
+https://github.com/rubenlagus/TelegramBots
+
+incluir jar en Proyecto
+https://mvnrepository.com/artifact/org.telegram/telegrambots/4.4.0
+
+https://core.telegram.org/bots/api#available-methods
+https://www.youtube.com/watch?v=xv-FYOizUSY
+https://github.com/MonsterDeveloper/java-telegram-bot-tutorial/blob/master/chapter1.md
+https://github.com/rubenlagus/TelegramBots/releases/tag/v4.4.1
+https://github.com/rubenlagus/TelegramBots/releases/tag/v3.5
+https://github.com/pengrad/java-telegram-bot-api
+https://github.com/rubenlagus/TelegramBots
+https://github.com/pengrad/java-telegram-bot-api
+https://github.com/pengrad/java-telegram-bot-api/releases/tag/4.0.0
+
+
+
+heroku
+https://www.youtube.com/watch?v=xv-FYOizUSY
+https://github.com/jherediab/TrmCopBot/tree/master/TrmCopBot
+https://trmcopbot.herokuapp.com/
+https://dashboard.heroku.com/apps/trmcopbot/deploy/github
+https://trmcopbot.herokuapp.com/setwebhook
+
+
