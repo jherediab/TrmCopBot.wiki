@@ -4,6 +4,8 @@ John Jairo Beltran Garcia  --  John Fredy Heredia Buitago
 Nombre Proyecto:  
 Bot para Telegram “Consulta Trm”
 
+video de la aplicacion: https://drive.google.com/file/d/12Ps5Or1L9PjTJQpTkKb4q1LpHwUWCkp2/view?usp=sharing
+
 Objetivos: 
 Desarrollar bot para Telegram
 Implementar un bot , con las aplicaciones de acceso libre como Telegram, con dichas herramientas ya que provee de api de desarrollo.
